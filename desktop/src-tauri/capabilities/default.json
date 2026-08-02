@@ -1,0 +1,15 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capability for the main window",
+  "windows": ["main"],
+  "remote": {
+    "urls": ["https://wed2.web-sd.com/*"]
+  },
+  "permissions": [
+    "core:default",
+    "opener:default",
+    "allow-save-and-open-file",
+    "allow-save-and-print-file"
+  ]
+}

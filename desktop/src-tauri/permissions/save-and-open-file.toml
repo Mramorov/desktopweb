@@ -1,0 +1,4 @@
+[[permission]]
+identifier = "allow-save-and-open-file"
+description = "Allows saving a generated document to disk and opening it with the associated application"
+commands.allow = ["save_and_open_file"]

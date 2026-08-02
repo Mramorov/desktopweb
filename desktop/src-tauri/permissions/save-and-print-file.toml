@@ -1,0 +1,4 @@
+[[permission]]
+identifier = "allow-save-and-print-file"
+description = "Allows saving a generated document to disk and printing it via the system print verb"
+commands.allow = ["save_and_print_file"]
